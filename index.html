@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#16a34a">
+<title>Pokemon Card Tracker</title>
+<link rel="manifest" href="manifest.json">
+<style>
+body{font-family:-apple-system,sans-serif;background:#f3f4f6;margin:0;padding:16px}
+.card{background:#fff;border-radius:16px;padding:16px;margin-bottom:12px}
+.good{color:#16a34a;font-weight:700}.bad{color:#dc2626;font-weight:700}
+</style>
+</head>
+<body>
+<div class="card">
+<h2>📈 Pokemon Card Profit Tracker</h2>
+<p>พร้อมติดตั้งเป็นแอปบน iPhone</p>
+</div>
+<div class="card">
+<p>กำไร = ราคาขาย - ราคาซื้อ - ค่าส่ง</p>
+</div>
+<script>
+if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js');}
+</script>
+</body>
+</html>
